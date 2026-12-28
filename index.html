@@ -24,26 +24,29 @@
 
     <header class="header">
 
-        <a href="#home" class="logo">Naod Berhe<span>.</span></a>
+    <a href="#home" class="logo">Naod Berhe<span>.</span></a>
 
-        <input type="checkbox" id="menu-toggle">
+    <input type="checkbox" id="menu-toggle">
 
-        <label for="menu-toggle" class="menu-icon">
-            <i class="fa-solid fa-bars"></i>
-        </label>
+    <label for="menu-toggle" class="menu-icon">
+        <i class="fa-solid fa-bars"></i>
+    </label>
 
-        <nav class="navbar">
+    <nav class="navbar">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+    </nav>
 
-            <a href="#home">Home</a>
-            <a href="#about">About</a>
-            <a href="#skills">Skills</a>
-            <a href="#projects">Projects</a>
-            <a href="#education">Education</a>
-            <a href="#contact">Contact</a>
+    <!-- Dark Mode Button -->
+    <button id="themeBtn" class="theme-btn" aria-label="Switch to dark mode">
+        <i class="fa-solid fa-moon"></i>
+    </button>
 
-        </nav>
-
-    </header>
+</header>
 
 
     <main>
@@ -58,7 +61,7 @@
 
                 <h1>Hi, I'm <span>Naod Berhe</span></h1>
 
-                <h2>Software Engineering Student</h2>
+               <h2><span class="typing-text">Software Engineering Student</span></h2>
 
                 <p>
                     I'm a passionate Software Engineering student and aspiring
@@ -256,7 +259,21 @@ I enjoy learning new technologies, solving problems
 
             </div>
 
+        <div class="project-filters">
 
+                <button class="filter-btn active" data-filter="all">
+        All Projects
+                </button>
+
+                <button class="filter-btn" data-filter="completed">
+        Completed
+                </button>
+
+                 <button class="filter-btn" data-filter="upcoming">
+        Upcoming
+          </button>
+
+             </div>
             <div class="projects-container">
 
 
@@ -493,90 +510,81 @@ I enjoy learning new technologies, solving problems
         </section>
 
 
-        <!-- Contact -->
+      <!-- Contact -->
+<section class="contact section" id="contact">
 
-        <section class="contact section" id="contact">
+    <div class="section-heading">
 
-            <div class="section-heading">
+        <span>GET IN TOUCH</span>
 
-                <span>GET IN TOUCH</span>
-                <h2>Contact <span>Me</span></h2>
+        <h2>Contact <span>Me</span></h2>
 
-                <p>
-                    Have a project idea or an opportunity?
-                    Feel free to connect with me.
-                </p>
+        <p>
+            Have a project idea or an opportunity?
+            Feel free to connect with me.
+        </p>
 
-            </div>
+    </div>
 
+    <div class="contact-container">
 
-            <div class="contact-container">
+        <div class="contact-card">
 
-                <div class="contact-card">
+            <i class="fa-brands fa-github"></i>
+            <h3>GitHub</h3>
+            <p>Explore my repositories and projects.</p>
 
-                    <i class="fa-brands fa-github"></i>
+            <a href="https://github.com/naodberhe999-maker"
+               target="_blank"
+               rel="noopener noreferrer">
+                Visit GitHub
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </a>
 
-                    <h3>GitHub</h3>
+        </div>
 
-                    <p>Explore my repositories and projects.</p>
+        <div class="contact-card">
 
-                    <a href="https://github.com/naodberhe999-maker"
-                       target="_blank"
-                       rel="noopener noreferrer">
-                        Visit GitHub
-                        <i class="fa-solid fa-arrow-up-right-from-square"></i>
-                    </a>
+            <i class="fa-brands fa-linkedin"></i>
+            <h3>LinkedIn</h3>
+            <p>Connect with me professionally.</p>
 
-                </div>
+            <a href="https://www.linkedin.com/in/naod-berhe-0b5771437"
+               target="_blank"
+               rel="noopener noreferrer">
+                Visit LinkedIn
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </a>
 
+        </div>
 
-                <div class="contact-card">
+        <div class="contact-card">
 
-                    <i class="fa-brands fa-linkedin"></i>
+            <i class="fa-solid fa-envelope"></i>
+            <h3>Email</h3>
+            <p>Send me a message for collaboration.</p>
 
-                    <h3>LinkedIn</h3>
+            <a href="mailto:YOUR_EMAIL@gmail.com">
+                Send Email
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </a>
 
-                    <p>Connect with me professionally.</p>
+        </div>
 
-                    <a href="https://www.linkedin.com/in/naod-berhe-0b5771437"
-                       target="_blank"
-                       rel="noopener noreferrer">
-                        Visit LinkedIn
-                        <i class="fa-solid fa-arrow-up-right-from-square"></i>
-                    </a>
+    </div>
 
-                </div>
-
-
-                <div class="contact-card">
-
-                    <i class="fa-solid fa-envelope"></i>
-
-                    <h3>Email</h3>
-
-                    <p>Send me a message for collaboration.</p>
-
-                    <a href="mailto:YOUR_EMAIL@gmail.com">
-                        Send Email
-                        <i class="fa-solid fa-arrow-up-right-from-square"></i>
-                    </a>
-
-                </div>
-
-            </div>
-
-        </section>
-
-     </main>
-
+</section>
 
     <!-- Footer -->
-
+<button id="topBtn" class="back-to-top"
+        aria-label="Back to top">
+    <i class="fa-solid fa-arrow-up"></i>
+</button>
     <footer class="footer">
 
         <p>© 2026 Naod Berhe. All Rights Reserved.</p>
 
     </footer>
-
+<script src="script.js"></script>
 </body>
 </html>
