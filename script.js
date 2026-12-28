@@ -1,4 +1,3 @@
-
 // 1. TYPING ANIMATION
 
 
@@ -56,6 +55,7 @@ if (typingText) {
 const menuToggle = document.getElementById("menu-toggle");
 const menuIcon = document.querySelector(".menu-icon i");
 const navLinks = document.querySelectorAll(".navbar a");
+const bottomNavLinks = document.querySelectorAll(".bottom-nav-link");
 
 if (menuToggle && menuIcon) {
 
@@ -84,6 +84,20 @@ if (menuToggle && menuIcon) {
 
     });
 }
+
+bottomNavLinks.forEach(function (link) {
+
+    link.addEventListener("click", function () {
+
+        bottomNavLinks.forEach(function (item) {
+            item.classList.remove("active");
+        });
+
+        link.classList.add("active");
+
+    });
+
+});
 
 
 
@@ -136,6 +150,16 @@ const sectionObserver = new IntersectionObserver(
                 const currentId = entry.target.getAttribute("id");
 
                 navLinks.forEach(function (link) {
+
+                    link.classList.remove("active");
+
+                    if (link.getAttribute("href") === "#" + currentId) {
+                        link.classList.add("active");
+                    }
+
+                });
+
+                bottomNavLinks.forEach(function (link) {
 
                     link.classList.remove("active");
 

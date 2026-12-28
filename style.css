@@ -46,6 +46,7 @@ section {
     display: flex;
     justify-content: space-between;
     align-items: center;
+    gap: 15px;
     z-index: 1000;
     border-bottom: 1px solid var(--border);
 }
@@ -90,9 +91,15 @@ section {
     display: none;
 }
 
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
 .menu-icon {
     display: none;
-    font-size: 24px;
+    font-size: 22px;
     cursor: pointer;
 }
 
@@ -139,6 +146,10 @@ section {
     font-size: 23px;
     margin: 15px 0;
     font-weight: 600;
+    min-height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
 }
 
 .home-content p {
@@ -617,6 +628,12 @@ section {
     color: #cbd5e1;
 }
 
+/* MOBILE BOTTOM NAVIGATION */
+
+.mobile-bottom-nav {
+    display: none;
+}
+
 /* ANIMATIONS */
 
 @keyframes slideLeft {
@@ -683,16 +700,33 @@ section {
 
 @media (max-width: 768px) {
 
+    body {
+        padding-bottom: 72px;
+    }
+
     section {
         padding: 75px 6%;
     }
 
     .header {
         padding: 17px 6%;
+        gap: 12px;
+    }
+
+    .header-actions {
+        gap: 10px;
     }
 
     .menu-icon {
-        display: block;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 40px;
+        height: 40px;
+        border-radius: 10px;
+        border: 1px solid var(--border);
+        background: var(--blue-light);
+        color: var(--dark);
     }
 
     .navbar {
@@ -738,6 +772,7 @@ section {
 
     .home-content h2 {
         font-size: 19px;
+        justify-content: center;
     }
 
     .home-buttons,
@@ -778,6 +813,46 @@ section {
 
     .contact-container {
         grid-template-columns: 1fr;
+    }
+
+    .mobile-bottom-nav {
+        display: flex;
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        justify-content: space-around;
+        align-items: center;
+        padding: 8px 10px;
+        background: rgba(255, 255, 255, 0.96);
+        backdrop-filter: blur(12px);
+        border-top: 1px solid var(--border);
+        z-index: 1000;
+    }
+
+    .bottom-nav-link {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 4px;
+        font-size: 11px;
+        font-weight: 500;
+        color: var(--text);
+        padding: 4px 10px;
+        border-radius: 8px;
+    }
+
+    .bottom-nav-link i {
+        font-size: 16px;
+    }
+
+    .bottom-nav-link.active {
+        color: var(--primary);
+        font-weight: 600;
+    }
+
+    .back-to-top {
+        bottom: 80px;
     }
 }
 
@@ -890,7 +965,7 @@ section {
     width: 40px;
     height: 40px;
     min-width: 40px;
-    border-radius: 50%;
+    border-radius: 10px;
     border: 1px solid var(--border);
     background: var(--blue-light);
     color: var(--primary);
@@ -917,21 +992,11 @@ body.dark-mode .theme-btn {
     gap: 15px;
 }
 
-@media (max-width: 768px) {
-    .header {
-        gap: 12px;
-    }
-
-    .theme-btn {
-        margin-left: auto;
-    }
-}
 #themeBtn:hover {
     background: #1d4ed8;
     transform: translateY(-3px);
     box-shadow: 0 8px 20px rgba(37, 99, 235, 0.2);
 }
-
 
 body.dark-mode #themeBtn {
     background: #1e293b;
@@ -943,6 +1008,7 @@ body.dark-mode #themeBtn {
 
 .typing-text {
     color: var(--primary);
+    white-space: nowrap;
 }
 
 .typing-text::after {
@@ -1127,6 +1193,21 @@ body.dark-mode .social-links a {
     body.dark-mode .navbar {
         background: #0f172a;
     }
+
+    body.dark-mode .menu-icon {
+        background: #1e293b;
+        color: #e2e8f0;
+        border-color: #334155;
+    }
+
+    body.dark-mode .mobile-bottom-nav {
+        background: rgba(15, 23, 42, 0.96);
+        border-top-color: #334155;
+    }
+
+    body.dark-mode .bottom-nav-link.active {
+        color: #60a5fa;
+    }
 }
 
 /* REDUCED MOTION SUPPORT */
@@ -1164,6 +1245,7 @@ body.dark-mode .footer p {
 body.dark-mode .footer span {
     color: #60a5fa;
 }
+
 /* Move Navigation and Dark Mode Closer to Right Corner */
 @media (min-width: 769px) {
     .header {

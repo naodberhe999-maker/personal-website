@@ -1,4 +1,4 @@
- <!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -24,29 +24,31 @@
 
     <header class="header">
 
-    <a href="#home" class="logo">Naod Berhe<span>.</span></a>
+        <a href="#home" class="logo">Naod Berhe<span>.</span></a>
 
-    <input type="checkbox" id="menu-toggle">
+        <input type="checkbox" id="menu-toggle">
 
-    <label for="menu-toggle" class="menu-icon">
-        <i class="fa-solid fa-bars"></i>
-    </label>
+        <nav class="navbar">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#education">Education</a>
+            <a href="#contact">Contact</a>
+        </nav>
 
-    <nav class="navbar">
-        <a href="#home">Home</a>
-        <a href="#about">About</a>
-        <a href="#skills">Skills</a>
-        <a href="#projects">Projects</a>
-        <a href="#education">Education</a>
-        <a href="#contact">Contact</a>
-    </nav>
+        <div class="header-actions">
+            <!-- Dark Mode Button -->
+            <button id="themeBtn" class="theme-btn" aria-label="Switch to dark mode">
+                <i class="fa-solid fa-moon"></i>
+            </button>
 
-    <!-- Dark Mode Button -->
-    <button id="themeBtn" class="theme-btn" aria-label="Switch to dark mode">
-        <i class="fa-solid fa-moon"></i>
-    </button>
+            <label for="menu-toggle" class="menu-icon" aria-label="Toggle menu">
+                <i class="fa-solid fa-bars"></i>
+            </label>
+        </div>
 
-</header>
+    </header>
 
 
     <main>
@@ -585,6 +587,26 @@ I enjoy learning new technologies, solving problems
         <p>© 2026 Naod Berhe. All Rights Reserved.</p>
 
     </footer>
+
+    <nav class="mobile-bottom-nav" aria-label="Mobile Navigation">
+        <a href="#home" class="bottom-nav-link active">
+            <i class="fa-solid fa-house"></i>
+            <span>Home</span>
+        </a>
+        <a href="#about" class="bottom-nav-link">
+            <i class="fa-solid fa-user"></i>
+            <span>About</span>
+        </a>
+        <a href="#projects" class="bottom-nav-link">
+            <i class="fa-solid fa-folder-open"></i>
+            <span>Projects</span>
+        </a>
+        <a href="#contact" class="bottom-nav-link">
+            <i class="fa-solid fa-envelope"></i>
+            <span>Contact</span>
+        </a>
+    </nav>
+
 <script src="script.js"></script>
 </body>
 </html>
